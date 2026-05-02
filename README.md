@@ -29,6 +29,7 @@ Atualmente, desenvolvo projetos próprios com foco em arquitetura de sistemas, d
 ## 📫 Contato
 
 📧 Email: bruno.pf2005@gmail.com
+
 🔗 LinkedIn: https://www.linkedin.com/in/bruno-oliveira2005
 
 ## 🛠️ Tecnologias
